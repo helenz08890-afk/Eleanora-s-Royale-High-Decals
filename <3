@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS Creative Fairy Decals</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:linear-gradient(180deg,#ffe6f4,#fff);
+text-align:center;
+}
+
+header{
+padding:40px 20px;
+font-size:36px;
+font-weight:bold;
+color:#ff4fa3;
+}
+
+.subtitle{
+margin-top:-10px;
+font-size:16px;
+color:#666;
+}
+
+.search{
+margin:30px auto;
+max-width:400px;
+}
+
+.search input{
+width:100%;
+padding:12px;
+border-radius:25px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+max-width:1000px;
+margin:40px auto;
+padding:0 20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:16px;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+.code{
+font-size:14px;
+margin:10px 0;
+word-break:break-all;
+color:#333;
+}
+
+button{
+padding:8px 16px;
+border:none;
+border-radius:20px;
+background:#ff6bb5;
+color:white;
+font-size:13px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff4fa3;
+}
+
+footer{
+margin-top:50px;
+padding:25px;
+font-size:14px;
+color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+MS Creative Fairy Decals
+<div class="subtitle">Royale High Clothing Decal Codes</div>
+</header>
+
+<div class="search">
+<input type="text" id="search" placeholder="Search decal code..." onkeyup="searchDecals()">
+</div>
+
+<div class="grid" id="grid">
+
+<div class="card"><div>Decal</div><div class="code">107559319960942</div><button onclick="copyCode('107559319960942')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">135617050096720</div><button onclick="copyCode('135617050096720')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">95056632924364</div><button onclick="copyCode('95056632924364')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">105577801180310</div><button onclick="copyCode('105577801180310')">Copy Code</button></div>
+<div class="card"><div>Dear Dollie x Sea Sweetheart</div><div class="code">134676425118307</div><button onclick="copyCode('134676425118307')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">76548299345702</div><button onclick="copyCode('76548299345702')">Copy Code</button></div>
+<div class="card"><div>TTYL Male Toggle</div><div class="code">100188432488966</div><button onclick="copyCode('100188432488966')">Copy Code</button></div>
+<div class="card"><div>TTYL Male</div><div class="code">81717269055470</div><button onclick="copyCode('81717269055470')">Copy Code</button></div>
+<div class="card"><div>TTYL</div><div class="code">112021739517711</div><button onclick="copyCode('112021739517711')">Copy Code</button></div>
+
+<div class="card"><div>Decal</div><div class="code">95129724624365</div><button onclick="copyCode('95129724624365')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">76378792347054</div><button onclick="copyCode('76378792347054')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">134067289055366</div><button onclick="copyCode('134067289055366')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">82189042885756</div><button onclick="copyCode('82189042885756')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">79765317669935</div><button onclick="copyCode('79765317669935')">Copy Code</button></div>
+<div class="card"><div>Posey Bod x Sea Sweetheart</div><div class="code">77871795656305</div><button onclick="copyCode('77871795656305')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">117156328688535</div><button onclick="copyCode('117156328688535')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">107906032506299</div><button onclick="copyCode('107906032506299')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">123098918186131</div><button onclick="copyCode('123098918186131')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">106106141532924</div><button onclick="copyCode('106106141532924')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">135625937667292</div><button onclick="copyCode('135625937667292')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">71824413772417</div><button onclick="copyCode('71824413772417')">Copy Code</button></div>
+
+<div class="card"><div>Decal</div><div class="code">104383730866738</div><button onclick="copyCode('104383730866738')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">70496068878990</div><button onclick="copyCode('70496068878990')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">104918314979299</div><button onclick="copyCode('104918314979299')">Copy Code</button></div>
+<div class="card"><div>Decal</div><div class="code">80086928460479</div><button onclick="copyCode('80086928460479')">Copy Code</button></div>
+
+</div>
+
+<footer>
+© 2026 MS Creative Fairy Decals
+</footer>
+
+<script>
+
+function copyCode(code){
+navigator.clipboard.writeText(code);
+alert("Copied decal code: " + code);
+}
+
+function searchDecals(){
+let input=document.getElementById("search").value.toLowerCase();
+let cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+let text=card.innerText.toLowerCase();
+if(text.includes(input)){
+card.style.display="block";
+}else{
+card.style.display="none";
+}
+});
+}
+
+</script>
+
+</body>
+</html>
